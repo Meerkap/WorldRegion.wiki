@@ -39,3 +39,8 @@
 
 * `double getDistanceBetween3DPoints( double aX, double aY, double aZ, double bX, double bY, double bZ) `
 * `double getDistanceBetween2DPoints( double aX, double aZ, double bX, double bZ)`
+
+***
+
+## Thank you for using my API
+### Meerkap | World Region `v1.5`
